@@ -1,1 +1,2 @@
-Welcome to the DetectiveTimelineWiki wiki!
+Добро пожаловать на DetectiveTimelineWiki!
+Здесь вы можете найти ответы на ваши вопросы по игре!
